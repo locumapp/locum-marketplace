@@ -1,8 +1,8 @@
 {
   "format": "locum-marketplace-index",
   "version": 1,
-  "commit": "dcae9c4f9467ca9484547d98f9d11b07ba9208d1",
-  "committedAt": 1794840084,
+  "commit": "32cc477ba9d2513a6c4c50c35dfca1ef8f903c95",
+  "committedAt": 1797953754,
   "items": [
     {
       "kind": "connection",
@@ -815,10 +815,10 @@
     {
       "kind": "template",
       "id": "inbox-triage",
-      "version": 1,
+      "version": 2,
       "minAppVersion": "0.1.175",
       "path": "templates/inbox-triage.json",
-      "sha256": "f5f2c197e869268104544ae012d816be6a6215bac13d85028e6df7d44af86c05",
+      "sha256": "0089dee55b7c122fc8bc69fdfd41db369c5489b61c220d78e08886c2bb3907be",
       "name": {
         "en": "Inbox triage",
         "pt-BR": "Triagem da caixa de entrada"
@@ -842,7 +842,7 @@
           {
             "provider": "claude-code",
             "models": [
-              "claude-sonnet-5"
+              "sonnet"
             ]
           }
         ],
@@ -869,9 +869,9 @@
     {
       "kind": "template",
       "id": "morning-briefing",
-      "version": 3,
+      "version": 4,
       "path": "templates/morning-briefing.json",
-      "sha256": "8d8114182d5bb1b98e0e15d540a24f6bba4808ec7789fad0fa61fb4524608f29",
+      "sha256": "13094508a435dc2978d926e6d41383bf32ba4a6b42b7f8cfe05dceb10dad4d2a",
       "name": {
         "en": "Morning briefing",
         "pt-BR": "Briefing matinal"
@@ -895,7 +895,7 @@
           {
             "provider": "claude-code",
             "models": [
-              "claude-sonnet-5"
+              "sonnet"
             ]
           }
         ],
@@ -914,9 +914,9 @@
     {
       "kind": "template",
       "id": "observability-watch",
-      "version": 3,
+      "version": 4,
       "path": "templates/observability-watch.json",
-      "sha256": "3f8badd50184f52cde2f3a19e1b14a562700f20f110aaa0f6b1cf8b2d91260d3",
+      "sha256": "175a58e126ca0da0dda86d6d31f11077915aefc33c42ba7e9ecb05af59dc17ef",
       "name": {
         "en": "Observability watch",
         "pt-BR": "Vigia de observabilidade"
@@ -941,7 +941,7 @@
           {
             "provider": "claude-code",
             "models": [
-              "claude-sonnet-5"
+              "sonnet"
             ]
           }
         ],
@@ -960,10 +960,10 @@
     {
       "kind": "template",
       "id": "pr-rereview",
-      "version": 10,
+      "version": 11,
       "minAppVersion": "0.1.232",
       "path": "templates/pr-rereview.json",
-      "sha256": "8c2017b67f84f85eb5f3846b268f06071cf0076317e333c2827e8a215e4415b1",
+      "sha256": "bf62dcf4bc1da794d8bfbd9639edb98d8aff4d227991631f4b5a9b491026229e",
       "name": {
         "en": "PR re-review",
         "pt-BR": "Nova revisão de PR"
@@ -985,7 +985,7 @@
           {
             "provider": "claude-code",
             "models": [
-              "claude-opus-5"
+              "opus"
             ]
           }
         ],
@@ -1015,10 +1015,10 @@
     {
       "kind": "template",
       "id": "pr-review",
-      "version": 6,
+      "version": 7,
       "minAppVersion": "0.1.213",
       "path": "templates/pr-review.json",
-      "sha256": "aa64afc419f6a0daa8e9324dafdcffdb3eed2eaeade1c74483ea917ebd46c010",
+      "sha256": "d20dfdffb6d0a013d99dd370c4a859c0983055e3f0628df2bfea25879a170f38",
       "name": {
         "en": "PR review",
         "pt-BR": "Revisão de PR"
@@ -1042,8 +1042,8 @@
           {
             "provider": "claude-code",
             "models": [
-              "claude-opus-5",
-              "claude-sonnet-5"
+              "opus",
+              "sonnet"
             ]
           }
         ],
@@ -1066,10 +1066,10 @@
     {
       "kind": "template",
       "id": "pr-thread-reply",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "0.1.166",
       "path": "templates/pr-thread-reply.json",
-      "sha256": "3668399efd700ab937df52c716c1a64d754b0cdf1b5ac4db1ea63171b7331658",
+      "sha256": "750a6ad1be115af49f5a660c214fbdceba65c3ed75681bbc893b3b4aebf69638",
       "name": {
         "en": "PR thread reply",
         "pt-BR": "Resposta em thread de PR"
@@ -1092,7 +1092,7 @@
           {
             "provider": "claude-code",
             "models": [
-              "claude-opus-5"
+              "opus"
             ]
           }
         ],
@@ -1117,10 +1117,10 @@
     {
       "kind": "template",
       "id": "slack-digest",
-      "version": 1,
+      "version": 2,
       "minAppVersion": "0.1.177",
       "path": "templates/slack-digest.json",
-      "sha256": "d302c7cc87a3239041497847be6df6ae91c011c2fb590ccaf14ebd39b17346a1",
+      "sha256": "95e4ef592cc8fb7786aa49afdfa61c1192a47566fe36714e94081fbcdc286c33",
       "name": {
         "en": "Slack digest",
         "pt-BR": "Digest do Slack"
@@ -1142,7 +1142,7 @@
           {
             "provider": "claude-code",
             "models": [
-              "claude-sonnet-5"
+              "sonnet"
             ]
           }
         ],
@@ -1163,9 +1163,9 @@
     {
       "kind": "template",
       "id": "slack-reply",
-      "version": 2,
+      "version": 3,
       "path": "templates/slack-reply.json",
-      "sha256": "b5a2dcf26adbf7fcf24806dfdd5f0e72f2b202471597fd04a31d87335fb88131",
+      "sha256": "caa4c98c4051d8b6c3a2225f014eeab512a32378357f30d30784cbf13f6a980b",
       "name": {
         "en": "Slack reply",
         "pt-BR": "Resposta no Slack"
@@ -1186,7 +1186,7 @@
           {
             "provider": "claude-code",
             "models": [
-              "claude-sonnet-5"
+              "sonnet"
             ]
           }
         ],
@@ -1257,9 +1257,9 @@
     {
       "kind": "template",
       "id": "teams-reply",
-      "version": 2,
+      "version": 3,
       "path": "templates/teams-reply.json",
-      "sha256": "457a49b2a64d51753ab36845cf4e83316e017a9361756eda8aac3fcbc4105d87",
+      "sha256": "3501841d0aef572baaa8a821f2a955224db299ef2b94059503d6aed836f6e448",
       "name": {
         "en": "Teams reply",
         "pt-BR": "Resposta no Teams"
@@ -1280,7 +1280,7 @@
           {
             "provider": "claude-code",
             "models": [
-              "claude-sonnet-5"
+              "sonnet"
             ]
           }
         ],
