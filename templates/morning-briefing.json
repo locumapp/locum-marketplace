@@ -1,7 +1,7 @@
 {
   "kind": "template",
   "id": "morning-briefing",
-  "version": 3,
+  "version": 4,
   "name": {
     "en": "Morning briefing",
     "pt-BR": "Briefing matinal"
@@ -34,7 +34,7 @@
             "name": "Leitura da Manhã",
             "needs": [],
             "optional": false,
-            "model": "claude-code/claude-sonnet-5",
+            "model": "claude-code/sonnet",
             "maxSteps": 20,
             "requiresServers": [
               "slack"
@@ -144,7 +144,7 @@
         {
           "provedor": "claude-code",
           "modelos": [
-            "claude-sonnet-5"
+            "sonnet"
           ]
         }
       ],
