@@ -1,7 +1,7 @@
 {
   "kind": "template",
   "id": "observability-watch",
-  "version": 3,
+  "version": 4,
   "name": {
     "en": "Observability watch",
     "pt-BR": "Vigia de observabilidade"
@@ -35,7 +35,7 @@
             "name": "Classificar Incidentes",
             "needs": [],
             "optional": false,
-            "model": "claude-code/claude-sonnet-5",
+            "model": "claude-code/sonnet",
             "maxSteps": 12,
             "requiresServers": [
               "grafana"
@@ -150,7 +150,7 @@
         {
           "provedor": "claude-code",
           "modelos": [
-            "claude-sonnet-5"
+            "sonnet"
           ]
         }
       ],
