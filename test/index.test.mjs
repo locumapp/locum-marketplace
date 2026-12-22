@@ -54,7 +54,7 @@ test("the index lists every item sorted, with the hash of the file bytes and the
   assert.deepEqual(review.requires, {
     connections: ["github"],
     servers: ["argocd"],
-    providers: [{ provider: "claude-code", models: ["claude-opus-5", "claude-sonnet-5"] }],
+    providers: [{ provider: "claude-code", models: ["opus", "sonnet"] }],
     skills: [],
     actions: ["github.checks_wait", "github.review_comment"],
     triggers: [{ kind: "poll", choose: ["owner", "repoMatch"] }],
